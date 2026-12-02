@@ -2,7 +2,7 @@
 
 **Data Engineer** | Databricks Certified Data Engineer building scalable batch and streaming data pipelines.
 
-📧 [padavalasai851@gmail.com](mailto:padavalasai851@gmail.com) · 📱 +91-8519960659 · 📍 Chennai, India
+📧 [padavalasai851@gmail.com](mailto:padavalasai851@gmail.com) · 📱 +91-8519960659 · 📍 Hyderabad, India
 
 ---
 
